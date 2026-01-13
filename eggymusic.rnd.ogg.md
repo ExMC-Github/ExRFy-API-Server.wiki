@@ -10,6 +10,4 @@
 
 https://eapi.iamexrfy.top/eggymusic.rnd.ogg
 
-<audio controls>
-    <source src="https://eapi.iamexrfy.top/eggymusic.rnd.ogg" type="audio/mpeg">
-</audio>
+[audio](https://eapi.iamexrfy.top/eggymusic.rnd.ogg")
