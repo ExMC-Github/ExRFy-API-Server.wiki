@@ -14,19 +14,36 @@ https://eapi.iamexrfy.top/eggymusic?file=75
 
 
 `<html>`
+
 `<head>`
+
 `<meta charset="gbk">`
+
 `<meta http-equiv="X-UA-Compatible" content="IE=edge">`
+
 `<meta name="viewport" content="width=device-width, initial-scale=1.0">`
+
 `<link rel="icon" href="https://user-assets.sxlcdn.com/images/1102164/Fho45EEEJZepGMnOPVHETTTvTeqF.png" type ="image/x-icon">`
+
 `<title>ExRFy 蛋仔音乐API</title>`
+
 `</head>`
+
 `<audio controls autoplay>`
+
 `<source src="[eggymusic.ogg?file=75.ogg](https://eapi.iamexrfy.top/eggymusic.ogg?file=75.ogg)"type="audio/ogg">`
+
 `</audio><br>`
+
 `当前音乐: 75.ogg`
+
 `<a href="[/eggymusic](https://eapi.iamexrfy.top/eggymusic)">随机一首</a> | <a href="[/eggymusic?file=74](https://eapi.iamexrfy.top/eggymusic?file=74)">上一首</a> | <a href="[/eggymusic?file=76](https://eapi.iamexrfy.top/eggymusic?file=76)">下一首</a><br>`
+
 `本接口访问次数: 10`
+
 `<br><br>`
+
 `<footer>Powered By <a href="https://github.com/ExMC-Github/ExRFy-API-Server">ExRFy API</a></footer>`
+
 `</html>`
+
